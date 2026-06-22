@@ -1,4 +1,4 @@
-# 🖼️ Pix2Pix Image-to-Image Translation with cGAN
+# 🖼️ Image-to-Image Translation with cGAN
 
 ## 📌 Introduction
 This project demonstrates **Image-to-Image Translation** using a **Conditional Generative Adversarial Network (cGAN)**, specifically the **Pix2Pix model**.  
